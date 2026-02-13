@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verrückte Börse</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background"></div>
+    <div class="container">
+        <header>
+            <h1>Verrückte Börse</h1>
+        </header>
+        
+        <main>
+            <section class="dashboard">
+                <div class="card balance-card">
+                    <h2>Dein Vermögen</h2>
+                    <div class="balance-info">
+                        <div class="info-item">
+                            <span class="label">Bargeld</span>
+                            <span class="value" id="cash-balance">$10,000.00</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Aktienwert</span>
+                            <span class="value" id="stock-value">$0.00</span>
+                        </div>
+                        <div class="info-item total">
+                            <span class="label">Gesamt</span>
+                            <span class="value" id="total-balance">$10,000.00</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="game-area">
+                <section class="market-section">
+                    <h2>Markt</h2>
+                    <div class="stock-list" id="stock-list">
+                        <!-- Stocks will be generated here -->
+                        <div class="loading">Lade Marktdaten...</div>
+                    </div>
+                </section>
+
+                <section class="portfolio-section">
+                    <h2>Dein Portfolio</h2>
+                    <div class="portfolio-list" id="portfolio-list">
+                        <!-- Portfolio items will be listed here -->
+                        <div class="empty-msg">Du besitzt noch keine Aktien.</div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

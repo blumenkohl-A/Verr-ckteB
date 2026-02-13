@@ -1,0 +1,15 @@
+version: '3.7'
+
+services:
+  app:
+    build: .
+    restart: always
+    networks:
+      - web
+    labels:
+      caddy: verrueckte-boerse.hackerwerkstatt.de
+      caddy.reverse_proxy: "{{upstreams 80}}"
+
+networks:
+  web:
+    external: true
